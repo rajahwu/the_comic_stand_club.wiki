@@ -20,3 +20,10 @@ The Comic Stand Club is a website where comic lovers can create and join groups,
 4. Forums
     - Group members can open a forum to start a discussion.
     - Group members can post or reply to forum comments.  
+5. Comments
+    - Club members can post comments in forums
+    - Comment owner can edit or delete comments
+6. Search
+    - Logged in users can search forums for content
+7. Web sockets
+   - Forums use web sockets for live feed
