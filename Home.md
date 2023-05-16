@@ -1,4 +1,6 @@
 Welcome to the The Comic Stand Club wiki!
+![comic_stand_docs](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/09eb23cf-0fae-419f-a59f-28fdf27f2dd1)
+
 
 ![comic_stand_mockup](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/77be052e-5b6f-439e-abe2-16c698c8be3f)
 
