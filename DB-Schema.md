@@ -1,5 +1,5 @@
 # The Comic Stand Club DB
-![The_Comic_Stand_Club](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/05545c54-406a-4b99-8e47-f9421903ab5d)
+![The_Comic_Stand_Club](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/40706dbd-250d-4d51-8038-f3980f72488e)
 
 
 [See Docs](https://dbdocs.io/rajahwu/The_Comic_Stand_Club)
