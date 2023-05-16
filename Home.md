@@ -1,4 +1,6 @@
 Welcome to the The Comic Stand Club wiki!
+[Live link](https://the-comic-stand-club.onrender.com)
+
 ![comic_stand_docs](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/09eb23cf-0fae-419f-a59f-28fdf27f2dd1)
 
 
