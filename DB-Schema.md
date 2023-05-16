@@ -6,50 +6,51 @@
 
 |Users | |
 |----------- | ----------- |
-| id | int, pk |
-| email | varchar |
-| hashed_password |
+| id | Primary key of the user. |
+| username | Site unique name of the user. |
+| email | Email address of the user. |
+| hashed_password | Hashed password of the user. |
 
 
 | Clubs | |
 |----------- | ----------- |
-| id | int, pk |
-| name | varchar |
-| description | varchar |
-|image_url | varchar |
-| owner_id | int |
+| id | Primary key of the club. |
+| name | Name of the club. |
+| description | Description of the club. |
+| image_url | URL of the club's image. |
+| owner_id | Foreign key referencing the user who owns the club. |
 
 | ClubMemberships | |
 |----------- | ----------- |
-| id | int |
-| club_id | int |
-| user_id | int |
+| id | Unique identifier for the club membership. |
+| club_id | Foreign key referencing the club. |
+| user_id | Foreign key referencing the user. |
 
 | Stands | |
 |----------- | ----------- |
-| id | int, pk |
-| name | varchar |
-| description | varchar |
-| characters | varchar |
-| user_id | int |
+| id | Primary key of the stand. |
+| name | Name of the stand. |
+| description | Description of the stand. |
+| characters | Characters associated with the stand. |
+| owner_id | Foreign key referencing the user who owns the stand. |
 
 | Forums | |
 |----------- | ----------- |
-| id | int, pk |
-| name | varchar |
-| description | varchar |
-| club_id | int |
-| public | bool |
+| id | Primary key of the forum. |
+| name | Name of the forum. |
+| description | Description of the forum. |
+| club_id | Foreign key referencing the club that the forum belongs to. |
+| public | Boolean indicating whether the forum is public or not. |
 
 | Comments | |
 |----------- | ----------- |
-| id | int, pk |
-| text | varchar |
-| user_id | int |
+| id | Primary key of the comment. |
+| text | Text content of the comment. |
+| user_id | Foreign key referencing the user who made the comment. |
 
 | ForumComments | |
 |----------- | ----------- |
-| id | int, pk |
-| forum_id | int 
-| comment_id | int |
+| id | Primary key of the forum comment. |
+| forum_id | Foreign key referencing the forum that the comment belongs to. | 
+| comment_id | Foreign key referencing the comment. |
 
