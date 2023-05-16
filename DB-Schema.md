@@ -2,7 +2,7 @@
 ![The_Comic_Stand_Club](https://github.com/rajahwu/the_comic_stand_club/assets/88601551/40706dbd-250d-4d51-8038-f3980f72488e)
 
 
-[See Docs](https://dbdocs.io/rajahwu/The_Comic_Stand_Club)
+[View Docs](https://dbdocs.io/rajahwu/The_Comic_Stand_Club)
 
 |Users | |
 |----------- | ----------- |
